@@ -56,7 +56,7 @@ python figures.py
 | `gtd_preparation.py` | Nettoyage : variables retenues, valeurs manquantes, traductions, nouvelles variables. Crée `data/gtd_propre.csv` |
 | `app.py` | Dashboard Streamlit : une section par question, un curseur de période, la définition stricte en option |
 | `figures.py` | Les 16 figures du rapport et de la présentation, dans `figures/` |
-| `livrables/` | Fiche d'oral : plan, minutage et réponses aux questions difficiles |
+| `livrables/` | [Rapport](livrables/Rapport_GTD_Clarian_DENIS.pdf) (26 pages) et [présentation](livrables/Presentation_GTD_Clarian_DENIS.pdf) (19 diapositives) en PDF, fiche d'oral |
 
 ## Limites
 
