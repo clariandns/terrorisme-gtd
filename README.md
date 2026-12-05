@@ -4,6 +4,8 @@ Analyse de la Global Terrorism Database (181 691 attaques, 135 variables) et das
 
 Projet du cours Visualisation de données, ESIEE Paris (E4), novembre 2026. Auteur : Clarian DENIS.
 
+![Le dashboard : curseur de période, définition stricte et chiffres clés](docs/capture.jpg)
+
 ## Ce que disent les données
 
 - **Un pic en 2014** : 44 490 morts, 5,4 fois plus qu'en 2011, puis une baisse de 40,6 % jusqu'en 2017.
