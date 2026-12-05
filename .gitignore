@@ -1,0 +1,6 @@
+# données GTD : redistribution non autorisée, et le fichier brut dépasse la limite de 100 Mo de GitHub
+data/*.csv
+# rapport et présentation : ils citent le nom de l'enseignant, à publier seulement avec son accord
+livrables/*.pdf
+.venv/
+__pycache__/
