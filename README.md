@@ -4,7 +4,7 @@ Analyse de la Global Terrorism Database (181 691 attaques, 135 variables) et das
 
 Projet du cours Visualisation de données, ESIEE Paris (E4), novembre 2026. Auteur : Clarian DENIS.
 
-![Le dashboard : curseur de période, définition stricte et chiffres clés](docs/capture.jpg)
+![Le dashboard : curseur de période, définition stricte et chiffres clés](docs/capture.png)
 
 ## Ce que disent les données
 
